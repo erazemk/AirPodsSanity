@@ -9,7 +9,7 @@ APP="build/AirPods Sanity.app"
 rm -rf build
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources" build/AppIcon.iconset
 cp ".build/release/AirPods Sanity" "$APP/Contents/MacOS/"
-cp -R en.lproj de.lproj "AirPods Sanity/airpods-icon.png" "AirPods Sanity/airpods-icon@2x.png" "$APP/Contents/Resources/"
+cp -R en.lproj de.lproj "$APP/Contents/Resources/"
 
 # actool needs Xcode, so make the app icon with sips and iconutil.
 for size in 16 32 128 256; do
